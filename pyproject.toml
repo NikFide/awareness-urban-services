@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "awareness"
+version = "1.0.0"
+description = "Model and calibration of spatial awareness of urban services"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "geopandas", "matplotlib", "pyarrow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,12 @@
+{
+  "city": "Milwaukee",
+  "seed": 214874192,
+  "n_samples": 1000,
+  "lambda": 2.273998,
+  "lambda_p05": 1.84693,
+  "lambda_p95": 2.655114,
+  "jsd_min": 0.007852,
+  "noise_floor": 0.006734,
+  "n_accepted": 219,
+  "D": 13.461945
+}

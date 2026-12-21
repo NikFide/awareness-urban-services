@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Modeling how spatial awareness bounds access to urban services"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Fidelibus
+    given-names: Nicolò
+    orcid: "https://orcid.org/0009-0001-2338-2334"
+    affiliation: "University School for Advanced Studies IUSS Pavia"
+  - family-names: Arosio
+    given-names: Marcello
+    orcid: "https://orcid.org/0000-0002-4845-8905"
+    affiliation: "University School for Advanced Studies IUSS Pavia"
+  - family-names: Starnini
+    given-names: Michele
+    orcid: "https://orcid.org/0000-0002-9161-5339"
+    affiliation: "Universitat Pompeu Fabra"
+repository-code: "https://github.com/NikFide/awareness-urban-services"
+preferred-citation:
+  type: article
+  title: "Modeling how spatial awareness bounds access to urban services"
+  authors:
+    - family-names: Fidelibus
+      given-names: Nicolò
+    - family-names: Arosio
+      given-names: Marcello
+    - family-names: Starnini
+      given-names: Michele
+  journal: "Nature Human Behaviour"
+  status: submitted

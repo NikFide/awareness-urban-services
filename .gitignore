@@ -1,0 +1,12 @@
+# Python cache and environments
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# outputs produced by running the scripts
+demo/output/
+
+# system files
+.DS_Store
